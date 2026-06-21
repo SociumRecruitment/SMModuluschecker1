@@ -1,0 +1,2 @@
+[console_scripts]
+vinny-automate = vinny_automate.main:cli
